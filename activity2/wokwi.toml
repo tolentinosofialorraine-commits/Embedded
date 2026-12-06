@@ -1,0 +1,4 @@
+[wokwi]
+version=1
+firmware= 'build/esp32.esp32.esp32/activity2.ino.bin'
+elf= 'build/esp32.esp32.esp32/activity2.ino.elf'
